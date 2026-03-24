@@ -1,0 +1,108 @@
+.job-card {
+  padding: var(--spacing-5);
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4);
+  background: white;
+}
+
+.job-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--color-primary);
+}
+
+.job-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.job-card-company {
+  display: flex;
+  gap: var(--spacing-4);
+  align-items: center;
+}
+
+.job-card-logo, .job-card-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  object-fit: contain;
+  background-color: #f3f4f6;
+  border: 1px solid #e5e7eb;
+}
+
+.job-card-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-gray);
+}
+
+.job-card-role {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--color-text);
+  margin-bottom: 2px;
+  line-height: 1.2;
+}
+
+.job-card-company-name {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+}
+
+.platform-icon {
+  font-size: 1rem;
+}
+
+.job-card-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-2);
+  margin-top: var(--spacing-2);
+}
+
+.job-card-detail-item {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+}
+
+.job-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+  padding-top: var(--spacing-4);
+  border-top: 1px solid var(--color-primary-light);
+}
+
+.job-card-actions-bottom {
+  display: flex;
+  gap: var(--spacing-2);
+}
+
+.bookmarked-icon {
+  color: var(--color-primary);
+}
+
+.delete-btn:hover {
+  color: var(--color-red);
+  background-color: rgba(239, 68, 68, 0.1);
+}
+
+.edit-btn:hover {
+  color: var(--color-primary);
+  background-color: var(--color-primary-light);
+}
